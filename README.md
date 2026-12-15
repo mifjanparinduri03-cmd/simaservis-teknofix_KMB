@@ -1,18 +1,31 @@
-# SIMASERVIS - Sistem Informasi Manajemen Servis Perangkat Komputer
-Studi Kasus: TeknoFix Medan (Proyek Akhir Pemrograman Web - D3 Teknik Komputer)
+# SIMASERVIS — Sistem Informasi Manajemen Servis Perangkat (TeknoFix Medan)
 
-## Pembagian Tugas Kelompok
-- **Anggota 1 (Nama):** Setup Database, Autentikasi & Role (F01-F02), REST API
-- **Anggota 2 (Nama):** Modul Pelanggan, Penerimaan Unit & Alur Tiket (F03-F06)
-- **Anggota 3 (Nama):** Modul Suku Cadang, Stok Otomatis, Nota PDF & Laporan (F07-F12)
+Aplikasi web manajemen layanan servis perangkat keras dan elektronik untuk studi kasus **TeknoFix Medan**, dibangun menggunakan arsitektur **PHP MVC dengan PDO** dan basis data **MySQL/MariaDB**.
 
-## Akun Uji Coba
-- **Admin:** username `admin` | password `password123`
-- **Teknisi:** username `teknisi1` | password `password123`
-- **Pemilik:** username `pemilik` | password `password123`
+---
 
-## Cara Instalasi
-*(Akan dilengkapi setelah struktur proyek selesai)*
+## Tautan Penting
+- **URL Aplikasi (Live Deployment):** `[Isi URL aplikasi yang sudah di-deploy]`
+- **Video Demo (YouTube Unlisted, 5–8 menit):** `[Isi tautan video YouTube unlisted]`
+- **File SQL Basis Data:** `database/simaservis.sql` *(sesuaikan dengan nama & lokasi file `.sql` di repo)*
 
-## Catatan Penggunaan AI Generatif
-*(Akan diisi daftar bagian kode yang dibantu AI beserta prompt utamanya sesuai ketentuan tugas)*
+---
+
+## Fitur Utama
+1. **Autentikasi & Manajemen Pengguna:** Login/logout dengan pengaturan hak akses peran (`Admin`, `Teknisi`).
+2. **Manajemen Pelanggan & Tiket Servis:** Pencatatan data pelanggan, pembuatan tiket servis dengan nomor unik (`TFX-YYYYMMDD-XXX`), serta penugasan teknisi.
+3. **Alur Status Berurutan & Riwayat Status:** Pembaruan status terarah (`Diterima` → `Diagnosa` → `Menunggu persetujuan biaya` → `Dalam perbaikan` → `Selesai siap diambil` → `Diambil` / `Dibatalkan`) beserta catatan dan stempel waktu.
+4. **Manajemen Suku Cadang & Pemakaian Part:** CRUD data suku cadang, peringatan stok minimum, pencatatan pemakaian *part* per tiket, dan pengurangan stok otomatis.
+5. **Pembayaran & Cetak Nota:** Pencatatan pembayaran dengan metode **Tunai**, **Transfer Bank**, dan **QRIS**, perhitungan total biaya jasa + *part*, serta cetak nota.
+6. **Cek Status Servis Publik (`?page=cek_status`):** Pelacakan status, tahapan proses, estimasi/total biaya, dan riwayat tiket oleh pelanggan menggunakan nomor tiket tanpa login.
+7. **Dashboard & Laporan Ekspor (`?page=laporan`):** Ringkasan metrik operasional, filter laporan pendapatan per periode & metode bayar, rekap servis per teknisi, ekspor **Excel**, serta **Cetak / PDF**.
+8. **REST API JSON:** Endpoint JSON untuk kebutuhan integrasi data tiket dan suku cadang.
+
+---
+
+## Cara Instalasi & Menjalankan di Lokal (XAMPP)
+
+1. **Clone Repositori**
+   ```bash
+   git clone [https://github.com/](https://github.com/)[username-github]/[nama-repo-simaservis].git
+   cd [nama-repo-simaservis]
