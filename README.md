@@ -7,7 +7,7 @@ Aplikasi web manajemen layanan servis perangkat keras dan elektronik untuk studi
 ## Tautan Penting
 - **URL Aplikasi (Live Deployment):** `[Isi URL aplikasi yang sudah di-deploy]`
 - **Video Demo (YouTube Unlisted, 5–8 menit):** `[Isi tautan video YouTube unlisted]`
-- **File SQL Basis Data:** `database/simaservis.sql` *(sesuaikan dengan nama & lokasi file `.sql` di repo)*
+- **File SQL Basis Data:** `db_simaservis.sql`
 
 ---
 
