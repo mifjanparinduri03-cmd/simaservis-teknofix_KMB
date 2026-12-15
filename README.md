@@ -1,10 +1,9 @@
-1. **Clone Repositori**
+# SIMASERVIS — Sistem Informasi Manajemen Servis Perangkat (TeknoFix Medan)
 
-   ```bash
-   git clone [https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git](https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git)
-   cd simaservis-teknofix_KMB
+Aplikasi web manajemen layanan servis perangkat keras dan elektronik untuk studi kasus **TeknoFix Medan**, dibangun menggunakan arsitektur **PHP MVC dengan PDO** dan basis data **MySQL/MariaDB**.
 
-   
+---
+
 ## Tautan Penting
 - **URL Aplikasi (Live Deployment):** `[Isi URL aplikasi yang sudah di-deploy]`
 - **Video Demo (YouTube Unlisted, 5–8 menit):** `[Isi tautan video YouTube unlisted]`
@@ -28,5 +27,5 @@
 
 1. **Clone Repositori**
    ```bash
-   git clone [https://github.com/](https://github.com/)[username-github]/[nama-repo-simaservis].git
-   cd [nama-repo-simaservis]
+   git clone [https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git](https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git)
+   cd simaservis-teknofix_KMB
