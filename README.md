@@ -13,7 +13,7 @@ Aplikasi web manajemen layanan servis perangkat keras dan elektronik untuk studi
 
 ## Fitur Utama
 1. **Autentikasi & Manajemen Pengguna:** Login/logout dengan pengaturan hak akses peran (`Admin`, `Teknisi`).
-2. **Manajemen Pelanggan & Tiket Servis:** Pencatatan data pelanggan, pembuatan tiket servis dengan nomor unik (`TFX-YYYYMMDD-XXX`), serta penugasan teknisi.
+2. **Manajemen Pelanggan & Tiket Servis:** Pencatatan data pelanggan, pembuatan tiket servis dengan nomor unik (`TFX-20261209-017`), serta penugasan teknisi.
 3. **Alur Status Berurutan & Riwayat Status:** Pembaruan status terarah (`Diterima` → `Diagnosa` → `Menunggu persetujuan biaya` → `Dalam perbaikan` → `Selesai siap diambil` → `Diambil` / `Dibatalkan`) beserta catatan dan stempel waktu.
 4. **Manajemen Suku Cadang & Pemakaian Part:** CRUD data suku cadang, peringatan stok minimum, pencatatan pemakaian *part* per tiket, dan pengurangan stok otomatis.
 5. **Pembayaran & Cetak Nota:** Pencatatan pembayaran dengan metode **Tunai**, **Transfer Bank**, dan **QRIS**, perhitungan total biaya jasa + *part*, serta cetak nota.
