@@ -1,17 +1,6 @@
-Lihat pada gambar kedua (`image_21f7d8.png`): di dalamnya masih tertulis format link Markdown `[https://github.com/...](https://github.com/...)` di dalam blok kode, sehingga saat diklik tergabung jadi URL ganda yang memicu **404**.
-
-### Cara Memperbaiki Supaya Benar-Benar Hilang
-
-Buka file `README.md`, lalu ganti bagian **1. Clone Repositori** menjadi teks polos tanpa format `[...](...)`:
-
-```markdown
 1. **Clone Repositori**
-
-   ```bash
-   git clone [https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git](https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git)
-   cd simaservis-teknofix_KMB
-
-```
+   `git clone [https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git](https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git)`
+   `cd simaservis-teknofix_KMB`
 
 ```
 
