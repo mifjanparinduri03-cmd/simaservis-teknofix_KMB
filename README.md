@@ -1,7 +1,28 @@
+Lihat pada gambar kedua (`image_21f7d8.png`): di dalamnya masih tertulis format link Markdown `[https://github.com/...](https://github.com/...)` di dalam blok kode, sehingga saat diklik tergabung jadi URL ganda yang memicu **404**.
+
+### Cara Memperbaiki Supaya Benar-Benar Hilang
+
+Buka file `README.md`, lalu ganti bagian **1. Clone Repositori** menjadi teks polos tanpa format `[...](...)`:
+
+```markdown
 1. **Clone Repositori**
+
    ```bash
    git clone [https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git](https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git)
    cd simaservis-teknofix_KMB
+
+```
+
+```
+
+*(Pastikan tidak ada tanda kurung siku `[` dan kurung biasa `(` yang membungkus URL tersebut).*
+
+### Setelah Diubah
+1. Simpan file `README.md` di VS Code.
+2. Lakukan *commit* dan *push* ke *branch* `main` (atau edit langsung lewat ikon pensil di halaman `README.md` GitHub lalu klik **Commit changes**).
+3. *Refresh* halaman `README.md` di GitHub, lalu klik tombol **Copy** di pojok kanan blok kode untuk menyalin perintahnya dengan aman[cite: 12].
+
+```
 
 ---
 
