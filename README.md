@@ -1,19 +1,8 @@
 1. **Clone Repositori**
-   `git clone [https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git](https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git)`
-   `cd simaservis-teknofix_KMB`
 
-```
-
-*(Pastikan tidak ada tanda kurung siku `[` dan kurung biasa `(` yang membungkus URL tersebut).*
-
-### Setelah Diubah
-1. Simpan file `README.md` di VS Code.
-2. Lakukan *commit* dan *push* ke *branch* `main` (atau edit langsung lewat ikon pensil di halaman `README.md` GitHub lalu klik **Commit changes**).
-3. *Refresh* halaman `README.md` di GitHub, lalu klik tombol **Copy** di pojok kanan blok kode untuk menyalin perintahnya dengan aman[cite: 12].
-
-```
-
----
+   ```bash
+   git clone [https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git](https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git)
+   cd simaservis-teknofix_KMB
 
 ## Tautan Penting
 - **URL Aplikasi (Live Deployment):** `[Isi URL aplikasi yang sudah di-deploy]`
