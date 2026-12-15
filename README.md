@@ -1,6 +1,7 @@
-# SIMASERVIS — Sistem Informasi Manajemen Servis Perangkat (TeknoFix Medan)
-
-Aplikasi web manajemen layanan servis perangkat keras dan elektronik untuk studi kasus **TeknoFix Medan**, dibangun menggunakan arsitektur **PHP MVC dengan PDO** dan basis data **MySQL/MariaDB**.
+1. **Clone Repositori**
+   ```bash
+   git clone [https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git](https://github.com/mifjanparinduri03-cmd/simaservis-teknofix_KMB.git)
+   cd simaservis-teknofix_KMB
 
 ---
 
