@@ -5,7 +5,7 @@ Aplikasi web manajemen layanan servis perangkat keras dan elektronik untuk studi
 ---
 
 ## Tautan Penting
-- **URL Aplikasi (Live Deployment):** `[Isi URL aplikasi yang sudah di-deploy]`
+- **URL Aplikasi (Live Deployment):** `https://teknofix-medankmb.web.id`
 - **Video Demo (YouTube Unlisted, 5–8 menit):** `[Isi tautan video YouTube unlisted]`
 - **File SQL Basis Data:** `db_simaservis.sql`
 
